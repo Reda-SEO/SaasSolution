@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="gradCircleOuterFavicon" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#2D2E6F"/>
+      <stop offset="100%" stop-color="#1A1B4B"/>
+    </radialGradient>
+    <radialGradient id="gradCircleInnerFavicon" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#4B4C89"/>
+      <stop offset="100%" stop-color="#2D2E6F"/>
+    </radialGradient>
+    <radialGradient id="gradStarFavicon" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#AEEEEE"/>
+      <stop offset="100%" stop-color="#4169E1"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="50" cy="50" r="45" fill="url(#gradCircleOuterFavicon)"/>
+  
+  <circle cx="50" cy="50" r="35" fill="url(#gradCircleInnerFavicon)"/>
+
+  <path d="M47 5L53 5L53 20L47 20ZM47 80L53 80L53 95L47 95ZM10 47L10 53L0 53L0 47ZM90 47L90 53L100 53L100 47Z" fill="#2D2E6F"/>
+
+  <path d="M50 30L60 50L50 70L40 50L50 30Z" fill="url(#gradStarFavicon)"/>
+</svg>
